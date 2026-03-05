@@ -1,1 +1,11 @@
-Am Learning Git
+* commit e1d4b1c91b7e48c346a59a878e81b5f6f67b4e4b
+| Author: bsc-inf-21-24 <bsc-inf-21-24@unima.ac.mw>
+| Date:   Thu Mar 5 23:06:29 2026 +0200
+| 
+|     initial commit:
+| 
+* commit 934011896adb062b241c6530fb749355497cb9ce
+  Author: bsc-inf-21-24 <bsc-inf-21-24@unima.ac.mw>
+  Date:   Thu Mar 5 23:04:44 2026 +0200
+  
+      initial commit:
